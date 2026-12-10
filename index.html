@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container{
+        width:100%;
+        background-color:blueviolet;
+        display: flex;
+        flex-wrap: wrap;
+        gap:10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .box{
+        margin:20px 20px;
+        height:150px;
+        width:100px;
+        background-color: aqua;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .rainbow{
+        height: 200px;
+        width:200px;
+    }
+    .rainbow-arc {
+  margin: 20px;
+  height: 300px;
+  width: 600px;
+  border-radius: 300px 300px 0 0;
+  background: radial-gradient(
+    circle at 50% 100%,
+    transparent 0%,
+    transparent 35%,
+    violet 35%,
+    indigo 43%,
+    blue 51%,
+    green 59%,
+    yellow 67%,
+    orange 75%,
+    red 100%
+  );
+}
+
+   .archery-target{
+    width:300px;
+    height:300px;
+    border-radius: 50%;
+    border:2px solid black;
+    background:radial-gradient(circle,yellow 20%,red 40%,blue 60%,black 100%);
+   }   
+   
+    @media (max-width:1100px){
+
+        .box{
+            margin:0px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+            width: calc(50% - 10px);
+        }
+  
+    }
+     @media (max-width:600px){
+
+        .container{
+            flex-direction: column;
+            width: 100%;
+        }
+    }
+    </style>
+    
+</head>
+<body>
+    <h3>Media Queries</h3>
+    <div class="container">
+    <div class="box">Box 1</div>
+    <div class="box">Box 2</div>
+    <div class="box">Box 3</div>
+    <div class="box">Box 4</div>
+    <div class="box">Box 5</div>
+    <div class="box">Box 6</div>
+    </div>
+    <h3>Rainbow</h3>
+  <div class="rainbow-arc">
+     <div class="arc red"></div>
+     <div class="arc orange"></div>
+     <div class="arc yellow"></div>
+     <div class="arc green"></div>
+     <div class="arc blue"></div>
+     <div class="arc purple"></div>
+     <div class="arc white"></div>
+</div>
+    <h3>Archery Target</h3>
+    <div class="archery-target"></div>    
+</body>
+</html>
